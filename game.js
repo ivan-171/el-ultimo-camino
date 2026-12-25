@@ -187,7 +187,7 @@
       '<section class="shell">' +
       '<div class="fog-layer fog-a"></div><div class="fog-layer fog-b"></div>' +
       '<header class="topbar">' +
-      '<div><strong>El Ultimo Camino</strong><span>Semilla ' +
+      '<div><strong>El Último Camino</strong><span>Semilla ' +
       escapeHtml(state.seed) +
       "</span></div>" +
       '<div class="topbar-actions">' +
@@ -225,14 +225,14 @@
       '<div class="title-moon" aria-hidden="true"></div>' +
       '<div class="title-road" aria-hidden="true"></div>' +
       '<div class="title-frame">' +
-      '<p class="eyebrow">Roguelite narrativo - iteracion 2 audiovisual</p>' +
-      "<h1>El Ultimo Camino</h1>" +
+      '<p class="eyebrow">Lumora · Aventura bajo el Velo</p>' +
+      "<h1>El Último Camino</h1>" +
       '<p class="subtitle">Una expedicion atraviesa el Velo hacia la ciudad desaparecida de Lumora.</p>' +
       '<div class="title-actions">' +
       button("Nueva partida", "new-game", "primary") +
       (hasSave ? button("Continuar", "continue-game") : "") +
       "</div>" +
-      '<p class="small">Version vertical audiovisual: mismas reglas, mas niebla, retratos, transiciones y audio procedural.</p>' +
+      '<p class="small">Cada decisión deja una huella.</p>' +
       "</div>" +
       "</section>"
     );

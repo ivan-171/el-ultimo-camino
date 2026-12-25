@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" preserveAspectRatio="xMidYMid slice" role="img" aria-label="La ciudad perdida de Lumora y el camino bajo la luna">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#18171e"/><stop offset=".55" stop-color="#514b58"/><stop offset="1" stop-color="#191a20"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#eae5df"/><stop offset=".72" stop-color="#c7bfce"/><stop offset="1" stop-color="#878296"/></radialGradient>
+ <linearGradient id="road" x2="0" y2="1"><stop stop-color="#8c8390"/><stop offset="1" stop-color="#303039"/></linearGradient>
+ <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0 V12" stroke="#b3acbe" opacity=".12" stroke-width="1"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<path fill="url(#sky)" d="M0 0h1440v960H0z"/>
+<circle cx="1080" cy="244" r="150" fill="#a59cae" opacity=".19" filter="url(#blur)"/>
+<circle cx="1080" cy="244" r="105" fill="url(#moon)"/>
+<g fill="#353443"><path d="M0 508L147 305 225 420 360 188 510 412 652 328 748 419 935 295 1060 402 1223 264 1440 501V960H0Z"/><path fill="#292934" d="M0 550L208 442 390 522 580 398 800 560 926 424 1108 528 1270 430 1440 540V960H0Z"/></g>
+<g fill="#23232c" stroke="#696170" stroke-width="2">
+ <path d="M765 588V471H780V442H795V468H816V434H831V471H854V489H882V394H895V363H910V394H927V490H956V468H984V436H999V468H1024V508H1045V476H1065V508H1092V590Z"/>
+ <path d="M879 395l29-66 23 66M902 399v44m-14-24h28M782 485v64m45-61v58m166-37v60" fill="none"/>
+ <path d="M901 528v-39q12-28 24 0v39" fill="#b4a5bf" opacity=".8"/>
+</g>
+<path fill="#24242d" d="M0 615q170-124 400-29t370 39q179-78 320-21t350-37v393H0Z"/>
+<path fill="url(#hatch)" d="M0 615q170-124 400-29t370 39q179-78 320-21t350-37v393H0Z"/>
+<path fill="url(#road)" d="M905 530q-60 63-190 112t-12 77q139 41 74 108L629 960h315q129-125 32-217-61-57-187-63-53-4 4-37 90-53 112-113Z"/>
+<path fill="none" stroke="#aaa1ae" stroke-width="3" opacity=".5" d="M905 533q-63 65-191 112t-11 77q146 44 69 112L631 960"/>
+<g fill="#15151c">
+ <path d="M0 559l68-42 38 24 32-65 42 55 61-35 73 64-10 84-97 140L130 960H0Z"/>
+ <path d="M1440 520l-85-48-51 51-50-36-60 55-36-31-79 95 39 146 134 208h188Z"/>
+ <path d="M101 780V490h9v290M106 528l-86 99 85-42-72 106 73-56 91 51-79-104 65 35zM245 720V486h7v234m-3-220-63 86 62-38-56 92 56-36 59 31-54-94 49 33zM1320 860V436h11v424m-6-410-112 161 108-52-94 150 99-73 114 65-101-148 92 53zM1160 787V565h8v222m-4-222-76 109 76-44-66 87 66-37 69 32-60-88 49 30z"/>
+</g>
+<g transform="translate(832 752)" fill="#111119"><path d="M-16 39l11-48 16-9 17 14 12 43H17l-8 24H-5l-5-24z"/><circle cx="10" cy="-23" r="10"/><path d="M38 34l23-51 4 2-20 51z"/></g>
+<g transform="translate(884 771) scale(.75)" fill="#15151c"><path d="M-18 41l12-43 16-14 15 10 13 47H16l-7 22H-4l-8-22z"/><circle cx="9" cy="-22" r="10"/></g>
+<g transform="translate(792 785) scale(.65)" fill="#181820"><path d="M-16 39l11-48 15-9 16 14 14 43H17l-8 24H-5l-5-24z"/><circle cx="10" cy="-23" r="10"/></g>
+<g stroke="#b5a8bd" stroke-width="18" opacity=".13" fill="none" filter="url(#blur)"><path d="M-80 465q400 60 800 0t800 25M0 604q430 25 790-30t680 28M0 763q400 45 720-20t720 0"/></g>
+</svg>

@@ -54,3 +54,7 @@ La partida activa se guarda automaticamente en `localStorage`. Al terminar y vol
 El juego no necesita backend. Puede publicarse directamente en GitHub Pages, Netlify, Vercel, Cloudflare Pages o cualquier hosting de archivos estaticos que sirva `index.html`, `styles.css`, `data.js`, `audio.js` y `game.js` desde la misma carpeta.
 
 Para GitHub Pages, sube todos los archivos de esta carpeta salvo `.agents` y `.git`, activa Pages desde la rama principal y usa la carpeta raiz como origen. El archivo `.nojekyll` ya esta incluido para que GitHub sirva los archivos tal cual.
+
+## Iteración 2.1 — El Velo
+
+Portada ilustrada en SVG original, retratos vectoriales en tinta, un itinerario vertical con las bifurcaciones diferenciadas y el grupo/inventario en formato compacto. En móvil se accede a la primera decisión sin atravesar una pantalla de estadísticas. Actas y combates comparten una jerarquía editorial, con controles táctiles amplios. Los datos, el motor, el audio existente y el formato de guardado no cambian; en game.js únicamente se ajustan tres textos de presentación.
